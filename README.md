@@ -1,7 +1,7 @@
 # Pitdeck — Feedback & Bug Reports
 
 Pitdeck is an offline-first automotive maintenance tracker for Android.
-This public repository is strictly for bug reports, feature requests, and the Privacy Policy.
+This public repository is strictly for bug reports and feature requests.
 
 - **Report a bug / request a feature:** [Open an Issue](../../issues/new/choose)
 - **Privacy Policy:** https://pitdeck.app/privacy
