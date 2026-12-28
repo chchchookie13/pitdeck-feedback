@@ -20,4 +20,4 @@ Paste the snippet copied from Torq if available. Do NOT include VINs, license pl
 **Device info**
 - Phone model:
 - Android version:
-- Torq version: v1.0.0
+- Pitdeck version: v1.0.0
